@@ -8,10 +8,10 @@ Myschedule works by using react, node.js and express, and MongoDB. When a user o
 
 The front end is built use React which is a javascript library used for building user interfaces and in our application, is the front end of the application and how users interact with the code. It handles the user interactions and the user interfaces and the way it works it is takes user input and sends the input to the backed through API calls.
 
-##Back end:
+## Back end:
 
 The back end is built with a combination of node.js and express. Node.js is a runtime environment used for express, and express is the back end of our web application, a framework, which handles HTTP requests and responses, manages data and handles the logic. As the middle layer, it handles the API request from the front end and processes the API request and then sends it to the database. 
 
-##Database 
+## Database 
 
-##Generally:
+## Generally:
