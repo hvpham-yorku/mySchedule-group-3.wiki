@@ -12,6 +12,7 @@ The front end is built use React which is a javascript library used for building
 
 The back end is built with a combination of node.js and express. Node.js is a runtime environment used for express, and express is the back end of our web application, a framework, which handles HTTP requests and responses, manages data and handles the logic. As the middle layer, it handles the API request from the front end and processes the API request and then sends it to the database. 
 
-## Database 
+## Database:
 
-## Generally:
+The database we choose is MongoDb because it was simple, clear, and more transparent to use compared to other databases. MongoDb is where all the information is stored from the users so if a user adds a task, it appears there, and the application works letting the backend access the database to read, update, delete, etc, the data it has on the application.
+
